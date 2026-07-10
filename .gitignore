@@ -1,0 +1,51 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+ENV/
+
+# ---- IDE / editor ----
+.idea/
+.vscode/
+.cadence/
+*.swp
+*.DS_Store
+
+# ---- Machine learning artifacts (large binaries — distributed separately) ----
+models/
+checkpoints/
+logs/
+*.h5
+*.keras
+*.ckpt
+*.pb
+*.tflite
+*.onnx
+
+# ---- Datasets (download separately, see README) ----
+data/
+*.zip
+*.rar
+*.tar
+*.tar.gz
+
+# ---- Local docs / thesis material (not part of the code repo) ----
+DOCS/
+
+# ---- Environment / secrets ----
+.env
+.env.*
